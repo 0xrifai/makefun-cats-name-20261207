@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "We call him Traffic because we found him sitting in the middle of the road at rush hour, and he still stops everything in its tracks.";
+  "We call him Traffic because we found him parked in the middle of the road at rush hour, and he still brings everything to a standstill.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
